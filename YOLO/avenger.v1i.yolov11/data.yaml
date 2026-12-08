@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['avenger and x men', 'mjonir', 'sentinel', 'shield', 'storm breaker']
+
+roboflow:
+  workspace: s-workspace-yjcup
+  project: avenger-hwchy
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/s-workspace-yjcup/avenger-hwchy/dataset/1
